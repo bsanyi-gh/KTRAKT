@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="KTRAKT" info="Adatszolgáltatás a termékdíj raktárba történő be- és kiszállításról, továbbá a raktárkészletről" mainDocumentId="KTRAKT_A" major="15" minor="0" mukodesiMod="NORMAL" name="KTRAKT kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás a termékdíj raktárba történő be- és kiszállításról, továbbá a raktárkészletről" webName="KTRAKT" webOnell="false">
+<WebUIModel csempeMod="MENU" id="KTRAKT" info="Adatszolgáltatás a termékdíj raktárba történő be- és kiszállításról, továbbá a raktárkészletről" mainDocumentId="KTRAKT_A" major="16" minor="0" mukodesiMod="NORMAL" name="KTRAKT kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás a termékdíj raktárba történő be- és kiszállításról, továbbá a raktárkészletről" webName="KTRAKT" webOnell="false">
     <Form id="KTRAKT_A" name="KTRAKT_A" webDefaultLength="4" webInfo="Adatszolgáltatás a termékdíj raktárba történő be- és kiszállításról, továbbá a raktárkészletről" webName="KTRAKT_A">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -8206,48 +8206,49 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>17802</CalcId>
+            <CalcId>101007</CalcId>
             <CalcId>17773</CalcId>
             <Msg>A Raktárkészlet mezőcsoportot csak abban az esetben lehet kitölteni, ha a részbizonylaton arról nyilatkozott, hogy az adatszolgáltatási időszak végén raktárkészlettel rendelkezik. (Hibakód=&lt;M154&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="error">
-            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
             <CalcId>17655</CalcId>
             <Msg>Raktár típusát kötelező megadni. A raktár típusa mező lehetséges értékei: I=Ipari termékdíj raktár, K=Kereskedelmi termékdíj raktár.  (Hibakód=&lt;M103&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="error">
-            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
             <Msg>A raktárkészletet kötelező megadni. (Hibakód=&lt;M109&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="error">
-            <CalcId>101009</CalcId>
+            <CalcId>101010</CalcId>
             <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;849246/n018&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="error">
-            <CalcId>101010</CalcId>
+            <CalcId>101011</CalcId>
             <Msg>[Nyomtatvány] Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;849247/q002&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="error">
-            <CalcId>101011</CalcId>
+            <CalcId>101012</CalcId>
             <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;439638/z019&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="error">
-            <CalcId>101012</CalcId>
+            <CalcId>101013</CalcId>
             <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;439639/z020&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="error">
-            <CalcId>101013</CalcId>
+            <CalcId>101014</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;439640/z021&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="error">
-            <CalcId>101014</CalcId>
+            <CalcId>101015</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;439641/z022&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="error">
-            <CalcId>101015</CalcId>
-            <Msg>[Nyomtatvány] Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1036751/w010&gt;)</Msg>
+            <CalcId>101016</CalcId>
+            <Msg>[Nyomtatvány] Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1118037/w010&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101016</CalcId>
+            <CalcId>101017</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
